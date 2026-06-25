@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;spring-security-jdbc-auth&apos;" deleteContents="true" description="Delete resource &apos;spring-security-jdbc-auth&apos;" element1="/spring-security-jdbc-auth" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1781589294988"/>
+</session>

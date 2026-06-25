@@ -1,0 +1,20 @@
+package com.codegnan.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+
+public class UserRestController {
+	@GetMapping("/admin")
+	public String admin() {
+		return "Welcome Admin";
+	}
+
+	@GetMapping("/user")
+	public String user() {
+		return "Hello user";
+	}
+
+	@GetMapping("/")
+	public String welcome() {
+		return "Welcome";
+	}
+}

@@ -1,0 +1,20 @@
+package com.codegnan.controller;
+
+import org.springframework.data.domain.Page;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.codegnan.model.Employee;
+import com.codegnan.servce.EmployeeService;
+
+import lombok.AllArgsConstructor;
+
+@AllArgsConstructor
+@RestController
+public class EmployeeController {
+	private EmployeeService service;
+
+	public Page<Employee> getEmployees(@RequestParam int pageNumber, @RequestParam int pageSize) {
+		return service.getEmployees(pageNumber, pageSize);
+	}
+}

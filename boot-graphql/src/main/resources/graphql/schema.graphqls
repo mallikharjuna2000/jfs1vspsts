@@ -1,0 +1,39 @@
+type User {
+
+    userId: ID
+    firstName: String
+    lastName: String
+    email: String
+    mobile: String
+}
+
+type Query {
+
+    findAllUsers: [User]
+
+    findUserById(
+        userId: ID!
+    ): User
+}
+
+type Mutation {
+
+    addUser(
+        firstName: String!,
+        lastName: String!,
+        email: String!,
+        mobile: String!
+    ): User
+
+    updateUser(
+        userId: ID!,
+        firstName: String!,
+        lastName: String!,
+        email: String!,
+        mobile: String!
+    ): User
+
+    deleteUser(
+        userId: ID!
+    ): String
+}

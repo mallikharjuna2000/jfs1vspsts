@@ -1,0 +1,8 @@
+package com.codegnan.controller;
+
+public class UserRestController {
+	@GetMapping("/admin")
+	public String admin() {
+		return "Welcome Admin";
+	}
+}

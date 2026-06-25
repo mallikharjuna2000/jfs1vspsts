@@ -1,0 +1,60 @@
+package com.codegnan.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.codegnan.dto.UserDto;
+import com.codegnan.mapper.UserMapper;
+import com.codegnan.repository.UserRepository;
+
+import lombok.AllArgsConstructor;
+
+@AllArgsConstructor
+@Service
+public class UserServiceImpl implements UserService{
+private UserRepository userRepository;
+private UserMapper userMapper;
+	@Override
+	public UserDto saveUser(UserDto userDto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public UserDto findByUserId(Integer userId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<UserDto> findAllUsers() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public UserDto updateUser(Integer userId, UserDto userDto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public UserDto patchUser(Integer userId, UserDto userDto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteByUserId(Integer userId) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public List<UserDto> saveAllUsers(List<UserDto> userDtos) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

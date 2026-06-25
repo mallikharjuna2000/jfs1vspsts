@@ -1,0 +1,13 @@
+type User {
+   userId: ID
+   firstName: String
+   lastName: String
+   email: String
+   phone: String
+}
+type Query {
+   findAllUsers: [User]
+   findUserById(
+       userId: ID!
+   ): User
+}

@@ -1,0 +1,72 @@
+package com.codegnan.service;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.stereotype.Service;
+
+import com.codegnan.dto.UserDto;
+import com.codegnan.mapper.UserMapper;
+import com.codegnan.model.User;
+import com.codegnan.repository.UserRepository;
+
+import lombok.AllArgsConstructor;
+
+@AllArgsConstructor
+@Service
+public class UserServiceImpl implements UserService{
+private UserRepository userRepository;
+private UserMapper userMapper;
+private static final Logger log=LoggerFactory.getLogger(UserServiceImpl.class);
+	@Override
+	public UserDto saveUser(UserDto userDto) {
+		log.info("Saving user with email : "+userDto.getEmailAddress());
+		Optional<User> existingUser=userRepository.findByEmail(userDto.getEmailAddress());
+		if(existingUser.isPresent()) {
+			throw new RecordAlreadyExistsException
+			("User with email already exists "+userDto.getEmailAddress());
+		}
+		User user=userMapper.toEntity(userDto);
+		User savedUser=userRepository.save(user);
+		return userMapper.toDto(savedUser);
+	}
+
+	@Override
+	public UserDto findByUserId(Integer userId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<UserDto> findAllUsers() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public UserDto updateUser(Integer userId, UserDto userDto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public UserDto patchUser(Integer userId, UserDto userDto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteByUserId(Integer userId) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public List<UserDto> saveAllUsers(List<UserDto> userDtos) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

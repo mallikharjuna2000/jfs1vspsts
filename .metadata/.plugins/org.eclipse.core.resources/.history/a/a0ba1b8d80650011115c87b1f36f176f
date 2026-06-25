@@ -1,0 +1,9 @@
+package com.codegnan.dto;
+
+public class UserDto {
+	private Integer userId;
+	private String fname;
+	private String lname;
+	private String emailAddress;
+	private String phone;
+}

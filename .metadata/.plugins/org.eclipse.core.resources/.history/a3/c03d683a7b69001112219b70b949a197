@@ -1,0 +1,5 @@
+package com.codegnan.util;
+
+public class JwtUtil {
+
+}
